@@ -85,4 +85,71 @@
 
 14]How do you add multiple files to git at a time ?
 
-    -> 
+    ->$ git add .
+
+
+15]How to commit the files ?
+
+    ->$ git commit -m "Java&Git&Github"
+
+
+16]How to add the remote origin ?
+
+    ->$ git remote add origin https://github.com/hemanthkonakalla02/GitPractice.git
+
+
+17]How to view remote URL ?
+
+    ->$ git remote -v
+
+
+
+18]How do you push the files to github ?
+
+    ->$ git push -u origin master
+
+
+19]Git cloning ?
+
+    ->Git cloning is a process of copying the project from github to local machine
+    ->Git cloning is a one time process
+    ->After cloning the project if someone has pushed the changes to Github then instead of cloning the project again simply i will pull the changes by using git pull.
+
+    ->$ git clone https://github.com/Fayaz-FLM/TestingProject
+
+
+20]How to get the changes from github to local ?
+
+    ->$ git pull
+
+
+21]How to create a new branch ?
+
+    ->$ git branch hemanthdev
+
+
+22]How to view all the branches ?
+
+    ->$ git branch -a
+
+
+23]How to switch between branches ?
+
+    ->$ git switch hemanthdev (or) $ git checkout master
+
+
+24]How to create a new branch and checkout at the same time ?
+
+    ->$ git checkout -b Operations
+
+
+25]Push the created branch to github ?
+
+    ->$ git push origin hemanthdev
+
+
+26]What is git stash ?
+
+    ->Git stash temporarily saves the uncommited changes and clears the working directory
+    ->git stash -u to include the untracked files.
+    
