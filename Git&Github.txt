@@ -152,4 +152,130 @@
 
     ->Git stash temporarily saves the uncommited changes and clears the working directory
     ->git stash -u to include the untracked files.
-    
+
+    ->$ git stash
+
+
+27]How to get back the stashed changes ?
+
+    ->$ git stash pop
+
+
+28]How to view the list of stashed files ?
+
+    ->$ git stash list
+
+
+
+29]What is git fetch ?
+
+    ->Downloads the latest commits and branches from github to local machine
+    ->$ git fetch --all
+
+
+30]Explain What is git merge ?
+
+    ->Git merge creates a merge commit
+    ->It preserves the commit structure
+    ->If the target branch has no new commits,then git does a fast-forward and create no merge commit
+
+    ->$ git merge master
+
+
+31]Explain What is git rebase ?
+
+    ->Git rebase replay commits on another branch
+    ->Git rebase re-writes history
+    ->Git rebase makes the linear history
+    ->We perform Git rebase in child branches 
+
+    ->$ git rebase master
+
+
+32]Explain what is git revert ?
+
+    ->Git revert is used to undo the changes made at specific commit by preserving the commit history
+    ->It creates a new commit that undoes the old one,so it is safe for shared branches
+
+    ->$ git revert 47c2b71
+
+
+33]Explain what is git reset ?
+
+    ->Git reset moves the HEAD back to the given commit
+    ->The later commits are no longer on the branch but still it can be recovered using git reflog for a while.
+    ->In git reset thier are 3 types:-
+        
+        1]$ git reset 8a5ede5 (mixed reset happens by default) : commits removed,but changes stay in working directory
+        2]$ git reset --soft 8a5ede5 : commits removed from branch,but changes stay staged.
+        3]$ git reset --hard 293bfce : commits removed,changes deleted from working directory.
+
+
+34]Explain What is git cherry-pick ?
+
+    ->git cherry-pick is used to select and apply specific commits from one branch to another branch
+
+        ->$ git cherry-pick 7eadb11 -n (File will be in staged area)
+        ->$ git cherry-pick 89c6eb9 -e (We can change the git commit message)
+
+
+35]Deleting the local branch ?
+
+    ->$ git branch -D Operations(Force Deletion)
+    ->$ git branch -d test (Safe Deletion)
+
+
+36]Deleting the branch in github ?
+
+    ->$ git push origin --delete TestingTeam
+
+
+
+37]How to view the git commit history for one specific branch or all the branches ?
+
+    ->$ git log --oneline
+    ->$ git log --oneline --all
+
+
+
+38]history of all actions even deleted ?
+
+    ->$ git reflog
+
+
+
+39]What are Merge Conflicts ?
+
+    ->When 2 branches modifies same line of code,git cannot auto-merge and ask the developer to resolve manually
+
+
+40]Steps to solve the merge conflicts ?
+
+    ->Once the merge conflicts has occured
+    ->I will open the file
+    ->Decide the final correct version
+    ->Remove the conflict markers
+    ->Save the file
+    ->Add the file to git
+    ->Commit the changes
+
+
+41]Explain git ignore ?
+
+    ->It specifies files/folders that git should ignore.
+
+
+42]Explain git fork ?
+
+    ->git fork creates the copy of another user repo into our github account
+
+    ->After forking the project
+    ->I will clone the project
+    ->I will create a new branch
+    ->I will start adding new features to the project
+    ->Save and commit the changes
+    ->Push the project to github
+    ->Raise the PR which directly goes to upstream
+    ->If the user satisfies with the changes or features then he will merge my pullrequest
+
+
