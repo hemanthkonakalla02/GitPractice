@@ -258,4 +258,24 @@
     ->Save the file
     ->Add the file to git
     ->Commit the changes
-    
+
+
+41]Explain git ignore ?
+
+    ->It specifies files/folders that git should ignore.
+
+
+42]Explain git fork ?
+
+    ->git fork creates the copy of another user repo into our github account
+
+    ->After forking the project
+    ->I will clone the project
+    ->I will create a new branch
+    ->I will start adding new features to the project
+    ->Save and commit the changes
+    ->Push the project to github
+    ->Raise the PR which directly goes to upstream
+    ->If the user satisfies with the changes or features then he will merge my pullrequest
+
+

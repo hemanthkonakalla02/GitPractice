@@ -1,0 +1,4 @@
+*.txt
+*.png
+*.mp4
+!Git&Github.txt
